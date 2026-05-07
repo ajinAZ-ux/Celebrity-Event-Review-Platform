@@ -1,0 +1,25 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database (SQLAlchemy + PostgreSQL 비동기)
+sqlalchemy>=2.0.0
+asyncpg
+psycopg2-binary
+redis
+
+# Validation & Settings
+pydantic[email]
+pydantic-settings
+
+# Security (비밀번호 해싱 & JWT)
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Cache
+redis
+
+# Utility
+python-dotenv
+
+greenlet
